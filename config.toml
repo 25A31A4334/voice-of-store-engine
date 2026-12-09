@@ -1,0 +1,3 @@
+# Supabase CLI project configuration.
+# The GitHub integration uses this folder and the SQL files in migrations/.
+project_id = "voice-of-store-engine"
